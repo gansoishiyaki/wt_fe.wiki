@@ -1,0 +1,1 @@
+`git push git@github.com.sub:gansoishiyaki/wt_fe.git master:master`
